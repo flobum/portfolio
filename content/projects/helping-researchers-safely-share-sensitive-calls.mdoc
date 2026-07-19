@@ -1,0 +1,148 @@
+---
+title: Redacting sensitive data from calls
+group: product-design
+order: 1
+goal: >-
+  Help Enterprise researchers confidently share customer interviews by giving
+  them predictable control over sensitive content — without depending on
+  unreliable AI.
+summary: >-
+  Stopped a failing face-blurring beta and shipped transcript-driven redaction
+  and full-video blur in six weeks — so enterprises could share calls without
+  losing research.
+employer: Dovetail
+employerHref: https://dovetail.com
+role: Product Design Lead
+period: Nov 2023 – Jan 2024
+tags:
+  - Enterprise
+  - Privacy
+  - Trust
+  - AI
+  - Research
+  - Product Strategy
+---
+## Context
+
+One of Dovetail's biggest enterprise opportunities was helping organisations confidently share research without exposing personally identifiable information (PII) and other sensitive participant data.
+
+Customers were adopting stricter privacy practices, but existing workflows made it difficult to safely share recordings without losing valuable research. Every conversation that couldn't be shared reduced the value of the platform.
+
+I led the Enterprise team responsible for taking an existing privacy feature through beta and into general availability. Instead, the beta revealed fundamental problems that led us to stop the release and redesign the solution around how researchers actually worked.
+
+My role:
+
+- Leading design and product for the enterprise team. Working closely with our researcher and engineering manager to test and release the feature.
+- Aligning leadership around why we couldn't release the feature and providing a successful path to release in 6 weeks instead.
+
+---
+
+## Stopping the release
+
+Before expanding the beta, we revisited customer research and tested the implementation with a small group of enterprise customers.
+
+The findings were consistent.
+
+- Face detection wasn't reliable enough for a privacy feature. Processing was slow and people could briefly appear unblurred.
+- Customers needed to protect far more than faces. Sensitive information was often unexpected, including documents, messages or personal information shared during screen recordings.
+- The workflow had been designed for administrators scheduling automated rules, while researchers needed to decide what to protect during active research projects.
+
+Working alongside my engineering manager, I presented the beta findings, customer research, technical risks and cost implications to leadership, recommending we stop the release and rethink the product direction.
+
+{% Figure
+   image="/images/projects/helping-researchers-safely-share-sensitive-calls/image (5).png"
+   caption="The original data retention feature we beta tested (excluding names / voices)"
+   size="full"
+   fit="natural"
+   frame="subtle" /%}
+
+{% Figure
+   image="/images/projects/helping-researchers-safely-share-sensitive-calls/image (6).png"
+   caption="Identifying new insights around workflows from the original research"
+   size="full"
+   fit="natural"
+   frame="subtle" /%}
+
+---
+
+## Building it into the research workflow
+
+The original solution treated privacy as an automated preprocessing step, but we found the opposite. Sensitive information was contextual, and researchers wanted to decide what should be protected while reviewing interviews, without losing transcripts, highlights or analysis attached to the original recording.
+
+I repositioned the feature from automated **obfuscation** to researcher-controlled **redaction**, allowing researchers to remove only the moments they considered sensitive while preserving the original recording.
+
+---
+
+## Enabling researchers to turn it on and off
+
+Customers didn't want to permanently modify their research, they needed a safe version they could confidently share while retaining access to the original recording for analysis in the future.
+
+Instead of replacing recordings, we introduced protected and original versions that allowed researchers with the right permissions to access the original video without affecting their insights.
+
+---
+
+## Secure and easy, over smart or complex
+
+Originally customers were telling us they needed the solution to be smart and to retain as much of the video as possible. Power users were spending hours in video editing tools trying to making this happen themselves, and this was who we were hearing from the most.
+
+Talking to customers during the design phase, we found that they actually wanted control over the timing of the redactions more than how they appeared in the video. They ultimately cared more about saving themselves time, and trusting that the redaction was going to work and not accidentally reveal the wrong thing. We ended up releasing with full-screen blurring only, because people could trust it immediately.
+
+---
+
+## What shipped
+
+Within six weeks, the team shipped two complementary capabilities into a second beta:
+
+- **Transcript-driven redaction**, allowing researchers to remove specific moments from the transcript, audio and video.
+- **Full-video blurring**, allowing organisations to create safe versions of recordings for storage and wider sharing.
+
+Both preserved the original recording and research while giving customers confidence to safely share insights across their organisation.
+
+{% ImagePair %}
+{% Figure
+   image="/images/projects/helping-researchers-safely-share-sensitive-calls/Redact - trigger.png"
+   caption="Redacting sensitive text and audio"
+   size="full"
+   fit="natural"
+   frame="subtle" /%}
+
+{% Figure
+   image="/images/projects/helping-researchers-safely-share-sensitive-calls/Redacted.png"
+   caption="Redacted moment from a call"
+   size="full"
+   fit="natural"
+   frame="subtle" /%}
+{% /ImagePair %}
+
+{% ImagePair %}
+{% Figure
+   image="/images/projects/helping-researchers-safely-share-sensitive-calls/Note - blurring.png"
+   caption="Blurring an entire video for storage"
+   size="full"
+   fit="natural"
+   frame="subtle" /%}
+
+{% Figure
+   image="/images/projects/helping-researchers-safely-share-sensitive-calls/Keep highlights blurred.png"
+   caption="Unblurring a video to re-analyze it"
+   size="full"
+   fit="natural"
+   frame="subtle" /%}
+{% /ImagePair %}
+
+---
+
+## Learnings
+
+There were two parts of this project I wish I had done differently:
+
+1. I designed the "redaction" workflow for caution and to slow users down a little bit, but I think I played it too safe. Customers were making a lot of redactions at once, and providing a 1-click option to do it would have saved them time. We did eventually do this in a follow-up release.
+1. Customers had a tonne of prior research they wanted to redact, but the solution we built was focused on active projects. They wanted a way to identify sensitive data at scale and redact it in bulk, as well as go through and blur all their videos that were in storage.
+1. As a research consumer, seeing a redacted moment in a video felt jarring and confusing because it wasn't clear what happened. We weren't explicit with why the video went blurred/muted, so we ended up adding labels to clarify it.
+
+---
+
+## Impact
+
+- 100 redactions were made within 2 weeks of releasing the second beta.
+- Redaction became the highest requested feature from non-enterprise plans (at least until I left 6 months later).

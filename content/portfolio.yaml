@@ -1,0 +1,232 @@
+# DEPRECATED — content is now edited in Keystatic at /keystatic.
+# Kept temporarily as a historical dump. Safe to delete once you're happy with Keystatic.
+
+# Portfolio content — edit this file to update your site.
+# Save the file and refresh the browser (dev server hot-reloads automatically).
+#
+# Tips:
+# - Keep indentation consistent (2 spaces, no tabs)
+# - Wrap text in quotes if it contains special characters like colons or quotes
+# - Groups were historically Wins / Misses / Meh; live content now uses
+#   Leadership and org / Vision and strategy / Product design in Keystatic
+# - Each project needs a unique id (use lowercase-with-dashes)
+
+site:
+  name: Rohan Fleming
+  title: Design & Product Owner
+  tagline: Ten years in product design — building products people love and growing into people leadership and product ownership.
+  email: rohanfleming@gmail.com
+  location: Greater Sydney Area
+  resumeUrl: /resume
+  social:
+    linkedin: https://www.linkedin.com/in/rohan-fleming-a8299076
+
+# Capability / strength cards above the project timeline.
+# Colours sampled from the textile reference (muted terracotta, mustard, forest, brown).
+# Optional `ink`: light (default, cream text) or dark (for brighter backgrounds).
+strengths:
+  - id: product-leadership
+    title: Product & design leadership
+    blurb: Setting direction, hiring designers, and shipping as both IC and manager.
+    color: "#A63E20"
+  - id: enterprise-platforms
+    title: Enterprise platform design
+    blurb: Complex B2B products at scale — ITSM, insights platforms, cross-product UX.
+    color: "#3D4A2C"
+  - id: 0-to-1
+    title: Zero-to-one product craft
+    blurb: Turning ambiguous bets into shipped products, teams, and integrations.
+    color: "#C49430"
+    ink: dark
+  - id: ai-building
+    title: AI-native building
+    blurb: Designing and shipping end-to-end with modern AI tooling.
+    color: "#3F2E23"
+
+groups:
+  - id: wins
+    name: Wins
+    projects:
+      - id: dovetail-head
+        title: Relaunched Dovetail as a customer insights platform
+        employer: Dovetail
+        employerHref: https://dovetail.com
+        role: Head of Design
+        period: 2023 – 2024
+        description: Transitioned into Head of Design to relaunch Dovetail as a customer insights platform — enhancing insight discoverability, PII protection, qualitative analysis, and navigation.
+        highlights:
+          - Relaunched Dovetail as insights platform
+          - PII protection and qualitative analysis
+          - Hired and led design team
+        tags:
+          - Product Strategy
+          - PII
+          - Leadership
+
+      - id: dovetail-senior
+        title: Launched customer insights product and integrations team
+        employer: Dovetail
+        employerHref: https://dovetail.com
+        role: Senior Product Designer
+        period: 2021 – 2023
+        description: Led design for a new customer insights product, launched the integrations team, and ran design and roadmap for growing enterprise satisfaction and deal closure.
+        highlights:
+          - Launched new customer insights product
+          - Built and launched integrations team
+          - Enterprise satisfaction and deal closure focus
+        tags:
+          - Customer Insights
+          - Integrations
+          - Enterprise
+
+      - id: atlassian-senior
+        title: Repositioned Jira Service Desk as a full ITSM platform
+        employer: Atlassian
+        employerHref: https://www.atlassian.com
+        role: Senior Product Designer
+        period: 2020 – 2021
+        description: Led design for bringing Opsgenie and Incident Management into Jira Service Desk, as part of repositioning the product as a full ITSM solution.
+        highlights:
+          - Opsgenie integration into JSD
+          - Incident Management workflows
+          - Repositioned JSD as full ITSM platform
+        tags:
+          - ITSM
+          - Opsgenie
+          - Incident Management
+
+      - id: atlassian-designer
+        title: Drove cross-product adoption between JSD and Jira Software
+        employer: Atlassian
+        employerHref: https://www.atlassian.com
+        role: Designer
+        period: 2017 – 2020
+        description: Fixed how Jira Service Desk and Jira Software work together to get more customers across both products — cross-product UX at one of the world's biggest software companies.
+        highlights:
+          - Cross-product integration design
+          - Drove adoption across JSD and JSW
+          - 3+ years deepening enterprise UX craft
+        tags:
+          - Cross-product
+          - Jira
+          - Enterprise UX
+
+      - id: dovetail-lead
+        title: Scaled self-service and enterprise customer growth
+        employer: Dovetail
+        employerHref: https://dovetail.com
+        role: Lead Product Designer
+        period: 2023 – 2024
+        description: Grew self-service, enterprise customers, integrations, and web traffic — working as both an IC and manager to a small team of designers and researchers.
+        highlights:
+          - Managed designers and researchers
+          - Scaled self-service and enterprise growth
+          - IC + people leadership hybrid role
+        tags:
+          - Team Management
+          - Self-Service
+          - Growth
+
+      - id: indie-apps
+        title: Shipping mobile apps from concept to App Store
+        employer: Independent
+        role: Founder & Builder
+        period: 2025 – Present
+        description: Building and launching my own mobile apps using Flutter, Figma, Cursor, and Claude — taking ideas from concept through design to shipped product.
+        highlights:
+          - End-to-end app development
+          - Flutter + AI-assisted workflow
+          - Concept to App Store
+        tags:
+          - Flutter
+          - Mobile
+          - Figma
+          - AI
+
+  - id: meh
+    name: Meh
+    projects:
+      - id: tactiq-staff
+        title: Shaping design direction for AI meeting intelligence
+        employer: Tactiq
+        employerHref: https://tactiq.io
+        role: Staff Product Designer
+        period: Jun 2026 – Present
+        description: Leading product design at Tactiq — an AI note taker for Google Meet, Zoom & Teams — shaping the product experience and design direction in Sydney. Still early. Too soon to call.
+        highlights:
+          - Staff-level product design leadership
+          - AI-powered meeting product
+          - Current role — outcomes still forming
+        tags:
+          - Product Design
+          - AI
+          - SaaS
+        href: https://tactiq.io
+
+      - id: dovetail-advisor
+        title: Mentored designers and drafted a dark mode system I didn't ship
+        employer: Dovetail
+        employerHref: https://dovetail.com
+        role: Product Advisor
+        period: 2024 – 2025
+        description: Stayed on in an advisory role to mentor new team members and develop a design system strategy for implementing dark mode. Useful. Quiet. Not a headline.
+        highlights:
+          - Mentored new design team members
+          - Dark mode design system strategy
+          - Advisory product design leadership
+        tags:
+          - Mentorship
+          - Design Systems
+          - Dark Mode
+
+      - id: atlassian-graduate
+        title: Improved activation and help center — incremental at best
+        employer: Atlassian
+        employerHref: https://www.atlassian.com
+        role: Graduate Designer
+        period: 2016 – 2017
+        description: Started at Atlassian improving activation and the help center experience for Jira Service Desk — learning enterprise product design at scale. Solid graduate work, not a defining impact.
+        highlights:
+          - Improved onboarding activation flows
+          - Redesigned help center experience
+          - First role in product design
+        tags:
+          - Onboarding
+          - Help Center
+          - Enterprise
+
+  - id: misses
+    name: Misses
+    projects:
+      - id: zitcha-lead
+        title: Bet on autonomous retail media that stayed mostly vision
+        employer: Zitcha
+        employerHref: https://zitcha.com
+        role: Product Design Lead
+        period: Nov 2025 – Apr 2026
+        description: Envisioned autonomous retail media and used AI to drive retail media spending. Strengthened IA and modernised the component library — but the bigger bet didn't fully leave the prototype and pitch stage.
+        highlights:
+          - AI-driven retail media vision that outpaced delivery
+          - Modernised component library
+          - Retail media IA overhaul
+        tags:
+          - Retail Media
+          - AI
+          - Design Systems
+          - IA
+
+      - id: zitcha-po
+        title: Stepped into product ownership without enough runway
+        employer: Zitcha
+        employerHref: https://zitcha.com
+        role: Product Owner
+        period: Apr – Jun 2026
+        description: Designed configuration experiences for setting up retail media, audiences, and margins — bridging design and product ownership. The move was right; the tenure wasn't long enough to prove it.
+        highlights:
+          - Configuration UX for retail media
+          - Audience and margin setup flows
+          - Product ownership transition cut short
+        tags:
+          - Product Ownership
+          - Configuration
+          - Retail Media

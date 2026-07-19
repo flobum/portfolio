@@ -1,0 +1,58 @@
+summary: >-
+  Product designer and product owner with ten years shipping enterprise and
+  AI-native products — from IC craft through design leadership.
+skills:
+  - Product & design leadership
+  - Enterprise platforms
+  - Zero-to-one product
+  - AI-native building
+companies:
+  - name: Tactiq
+    href: https://tactiq.io
+    period: Jun 2026 – Present
+    roles:
+      - title: Staff Product Designer
+        detail: >-
+          Leading product design for an AI note taker across Google Meet, Zoom,
+          and Teams.
+  - name: Zitcha
+    href: https://zitcha.com
+    period: Nov 2025 – Jun 2026
+    roles:
+      - title: Product Owner · Product Design Lead
+        detail: >-
+          Retail media configuration and ownership; autonomous retail media
+          vision, IA, and component library modernisation.
+  - name: Dovetail
+    href: https://dovetail.com
+    period: Jul 2021 – Oct 2025
+    roles:
+      - title: Head of Design
+        period: Nov 2023 – Oct 2024
+        detail: >-
+          Relaunched Dovetail as a customer insights platform. Hired and led
+          the design team.
+      - title: Lead · Senior Product Designer
+        period: Jul 2021 – May 2024
+        detail: >-
+          New insights product, integrations team, self-service and enterprise
+          growth — IC and people leadership.
+  - name: Atlassian
+    href: https://www.atlassian.com
+    period: Jan 2016 – Jun 2021
+    roles:
+      - title: Senior Product Designer
+        period: Oct 2020 – Jun 2021
+        detail: >-
+          Opsgenie and Incident Management into Jira Service Desk —
+          repositioning as ITSM.
+      - title: Designer · Graduate Designer
+        period: Jan 2016 – Sep 2020
+        detail: Cross-product UX between Jira Service Desk and Jira Software.
+education:
+  - school: University of Technology Sydney
+    credential: Master of Information Technology
+    period: 2015 – 2016
+  - school: University of Technology Sydney
+    credential: Bachelor of Information Technology
+    period: 2012 – 2014

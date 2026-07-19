@@ -1,0 +1,113 @@
+intro: What a way to make a living.
+roles:
+  - kind: role
+    employer: Tactiq
+    role: Staff Product Designer
+    period: Jun 2026 – Present
+    summary: >-
+      Leading product design for an AI note taker across Google Meet, Zoom, and
+      Teams.
+    href: https://tactiq.io
+  - kind: role
+    employer: Zitcha
+    role: Product Owner
+    period: Apr 2026 – Jun 2026
+    summary: >-
+      Stepped into product ownership — configuration for retail media,
+      audiences, and margins.
+    href: https://zitcha.com
+  - kind: role
+    employer: Zitcha
+    role: Product Design Lead
+    period: Nov 2025 – Apr 2026
+    summary: Autonomous retail media vision, IA, and modernising the component library.
+    href: https://zitcha.com
+  - kind: break
+    employer: Full-time break
+    role: Driving and vibing
+    period: Jul 2024 - Oct 2025
+    summary: Living in a van, doing a lap, and making things.
+  - kind: role
+    employer: Dovetail
+    role: Contract — Design System
+    period: Nov 2024 – Oct 2025
+    summary: Design system work alongside advisory, including dark mode strategy.
+    href: https://dovetail.com
+  - kind: role
+    employer: Dovetail
+    role: Product Advisor
+    period: Jul 2024 – Oct 2025
+    summary: Mentored new designers and shaped a dark mode design system strategy.
+    href: https://dovetail.com
+  - kind: role
+    employer: Dovetail
+    role: Head of Design
+    period: Nov 2023 – Jul 2024
+    summary: >-
+      Relaunched Dovetail as a customer insights platform. Hired and led the
+      design team.
+    href: https://dovetail.com
+  - kind: role
+    employer: Dovetail
+    role: Lead Product Designer
+    period: Aug 2023 – May 2024
+    summary: Grew self-service, enterprise, and integrations — IC and manager.
+    href: https://dovetail.com
+  - kind: role
+    employer: Dovetail
+    role: Senior Product Designer
+    period: Jul 2021 – Sep 2023
+    summary: >-
+      Led design for a new customer insights product and launched the
+      integrations team.
+    href: https://dovetail.com
+  - kind: role
+    employer: Atlassian
+    role: Senior Product Designer
+    period: Oct 2020 – Jun 2021
+    summary: >-
+      Opsgenie and Incident Management into Jira Service Desk — repositioning as
+      ITSM.
+    href: https://www.atlassian.com
+  - kind: role
+    employer: Atlassian
+    role: Designer
+    period: Apr 2017 – Sep 2020
+    summary: Cross-product UX between Jira Service Desk and Jira Software.
+    href: https://www.atlassian.com
+  - kind: role
+    employer: Atlassian
+    role: Graduate Designer
+    period: Jan 2016 – Mar 2017
+    summary: Activation and help center for Jira Service Desk.
+    href: https://www.atlassian.com
+  - kind: role
+    employer: UTS
+    role: Interface Design Tutor
+    period: Mar 2015 – Jul 2015
+  - kind: role
+    employer: CPA Global
+    role: QA Intern
+    period: Jan 2015 – Apr 2015
+  - kind: role
+    employer: Vivant
+    role: UX Research & Design Intern
+    period: Jan 2014 – Jul 2014
+  - kind: role
+    employer: American Express
+    role: Business Analyst
+    period: Jul 2012 – Dec 2012
+  - kind: role
+    employer: Sons Of Alamo
+    role: Musician
+    period: 2009 – 2014
+education:
+  - school: University of Technology Sydney
+    credential: Master of Information Technology
+    period: 2015 – 2016
+  - school: University of Technology Sydney
+    credential: Bachelor of Information Technology
+    period: 2012 – 2014
+  - school: Central Coast Grammar School
+    credential: Secondary education
+    period: 2006 – 2011
