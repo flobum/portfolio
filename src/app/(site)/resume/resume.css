@@ -1,0 +1,382 @@
+/* Resume — scoped A4 layout. Imported only on /resume. */
+
+.cv {
+  --cv-ink: #2c241c;
+  --cv-muted: #6f6456;
+  --cv-faint: #a89880;
+  --cv-rule: rgba(44, 36, 28, 0.18);
+  --cv-accent: #a63e20;
+  --cv-paper: #f7f4eb;
+
+  box-sizing: border-box;
+  width: 210mm;
+  height: 297mm;
+  margin: 0 auto;
+  padding: 9mm 10mm 8mm;
+  background: var(--cv-paper);
+  color: var(--cv-ink);
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 9pt;
+  line-height: 1.35;
+  overflow: hidden;
+  box-shadow:
+    0 1px 0 rgba(44, 36, 28, 0.06),
+    0 16px 40px rgba(44, 36, 28, 0.1);
+}
+
+.cv *,
+.cv *::before,
+.cv *::after {
+  box-sizing: border-box;
+}
+
+/* —— Masthead —— */
+
+.cv-head {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto auto auto;
+  column-gap: 12mm;
+  row-gap: 2mm;
+  padding-bottom: 4mm;
+  margin-bottom: 5mm;
+  border-bottom: 1.5pt solid var(--cv-ink);
+}
+
+.cv-identity {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.cv-name {
+  margin: 0;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 22pt;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.cv-role {
+  margin: 1.5mm 0 0;
+  font-size: 8.5pt;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--cv-accent);
+}
+
+.cv-lede {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  margin: 0;
+  max-width: 52em;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: color-mix(in srgb, var(--cv-ink) 88%, transparent);
+}
+
+.cv-contact {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: start;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: right;
+  font-size: 7pt;
+  line-height: 1.5;
+  color: var(--cv-muted);
+}
+
+.cv-contact a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cv-contact a:hover {
+  color: var(--cv-accent);
+}
+
+/* —— Two-column body —— */
+
+.cv-grid {
+  display: grid;
+  grid-template-columns: 62mm 1fr;
+  column-gap: 7mm;
+  height: calc(297mm - 9mm - 8mm - 5mm - 18mm);
+  align-content: start;
+}
+
+.cv-side {
+  display: flex;
+  flex-direction: column;
+  gap: 4.5mm;
+  padding-right: 5mm;
+  border-right: 0.75pt solid var(--cv-rule);
+}
+
+.cv-main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* —— Section labels —— */
+
+.cv-kicker {
+  margin: 0 0 2mm;
+  font-size: 6.5pt;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cv-faint);
+}
+
+/* —— Sidebar blocks —— */
+
+.cv-block {
+  margin: 0;
+}
+
+.cv-tags {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1mm 3mm;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-tags li {
+  font-size: 7.5pt;
+  line-height: 1.3;
+  color: var(--cv-ink);
+}
+
+.cv-tools {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1mm 3mm;
+}
+
+.cv-tools li {
+  font-size: 7.5pt;
+  color: var(--cv-ink);
+}
+
+.cv-edu {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-edu > li + li {
+  margin-top: 2.5mm;
+}
+
+.cv-edu-degree {
+  margin: 0;
+  font-size: 7.5pt;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+
+.cv-edu-school {
+  margin: 0.5mm 0 0;
+  font-size: 6.5pt;
+  color: var(--cv-muted);
+}
+
+.cv-edu-when {
+  margin: 0.5mm 0 0;
+  font-size: 6.5pt;
+  font-variant-numeric: tabular-nums;
+  color: var(--cv-faint);
+}
+
+/* —— Experience —— */
+
+.cv-jobs {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+  gap: 3.5mm;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-height: 100%;
+}
+
+.cv-job {
+  margin: 0;
+}
+
+.cv-job-top {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2mm;
+  align-items: baseline;
+}
+
+.cv-job-co {
+  margin: 0;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 10pt;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.cv-job-co a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cv-when {
+  font-size: 6.5pt;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+  color: var(--cv-muted);
+  white-space: nowrap;
+}
+
+.cv-roles {
+  margin: 1.5mm 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-roles > li + li {
+  margin-top: 1.5mm;
+}
+
+.cv-role-line {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2mm;
+  align-items: baseline;
+}
+
+.cv-role-title {
+  margin: 0;
+  font-size: 8pt;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+}
+
+.cv-when-sub {
+  color: var(--cv-faint);
+}
+
+.cv-role-note {
+  margin: 0.8mm 0 0;
+  font-size: 7.5pt;
+  line-height: 1.35;
+  color: var(--cv-muted);
+}
+
+/* —— Screen preview (narrow viewports) —— */
+
+@media (max-width: 720px) {
+  .cv {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    padding: 1.25rem 1rem;
+    overflow: visible;
+  }
+
+  .cv-head {
+    grid-template-columns: 1fr;
+    row-gap: 3mm;
+  }
+
+  .cv-contact {
+    grid-column: 1;
+    grid-row: 3;
+    text-align: left;
+  }
+
+  .cv-grid {
+    grid-template-columns: 1fr;
+    row-gap: 6mm;
+    height: auto;
+  }
+
+  .cv-side {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4mm 5mm;
+    padding-right: 0;
+    padding-bottom: 4mm;
+    border-right: none;
+    border-bottom: 0.75pt solid var(--cv-rule);
+  }
+
+  .cv-side .cv-block:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .cv-jobs {
+    justify-content: flex-start;
+  }
+}
+
+/* —— Print / PDF —— */
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  html,
+  body {
+    background: white !important;
+  }
+
+  .site-shell::before {
+    display: none !important;
+  }
+
+  .resume-page {
+    background: white !important;
+  }
+
+  .resume-stage {
+    padding: 0 !important;
+  }
+
+  .cv {
+    width: 210mm;
+    height: 297mm;
+    margin: 0;
+    padding: 9mm 10mm 8mm;
+    overflow: hidden;
+    box-shadow: none;
+    background: white;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .cv-grid {
+    grid-template-columns: 62mm 1fr !important;
+    height: calc(297mm - 9mm - 8mm - 5mm - 18mm);
+  }
+
+  .cv-side {
+    border-right: 0.75pt solid var(--cv-rule);
+  }
+
+  .cv-contact a,
+  .cv-job-co a {
+    color: inherit;
+    text-decoration: none;
+  }
+}

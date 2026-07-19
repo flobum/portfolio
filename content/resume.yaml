@@ -1,11 +1,23 @@
-summary: >-
-  Product designer and product owner with ten years shipping enterprise and
-  AI-native products — from IC craft through design leadership.
-skills:
-  - Product & design leadership
-  - Enterprise platforms
-  - Zero-to-one product
-  - AI-native building
+summary: Product designer and owner with 10 years experience. Building AI tools.
+skillGroups:
+  - label: Skills
+    items:
+      - Product design
+      - Product ownership
+      - Design systems
+      - Information architecture
+      - Design leadership & hiring
+      - Enterprise / B2B platforms
+      - Zero-to-one product
+      - AI product design
+  - label: Tooling
+    items:
+      - Figma
+      - Cursor
+      - Claude
+      - Flutter
+      - Design tokens
+      - Prototyping
 companies:
   - name: Tactiq
     href: https://tactiq.io
@@ -30,8 +42,8 @@ companies:
       - title: Head of Design
         period: Nov 2023 – Oct 2024
         detail: >-
-          Relaunched Dovetail as a customer insights platform. Hired and led
-          the design team.
+          Relaunched Dovetail as a customer insights platform. Hired and led the
+          design team.
       - title: Lead · Senior Product Designer
         period: Jul 2021 – May 2024
         detail: >-

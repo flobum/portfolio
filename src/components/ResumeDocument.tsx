@@ -7,17 +7,20 @@ type ResumeDocumentProps = {
 
 export function ResumeDocument({ site, resume }: ResumeDocumentProps) {
   const linkedinLabel = site.social.linkedin
-    ? site.social.linkedin.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")
+    ? site.social.linkedin
+        .replace(/^https?:\/\/(www\.)?/, "")
+        .replace(/\/$/, "")
     : null;
 
   return (
-    <article className="resume-sheet">
-      <header className="resume-header">
-        <div>
-          <h1 className="resume-name">{site.name}</h1>
-          <p className="resume-title">{site.title}</p>
+    <article className="cv">
+      <header className="cv-head">
+        <div className="cv-identity">
+          <h1 className="cv-name">{site.name}</h1>
+          <p className="cv-role">{site.title}</p>
         </div>
-        <ul className="resume-contact">
+
+        <ul className="cv-contact">
           {site.location ? <li>{site.location}</li> : null}
           {site.email ? (
             <li>
@@ -26,77 +29,104 @@ export function ResumeDocument({ site, resume }: ResumeDocumentProps) {
           ) : null}
           {linkedinLabel && site.social.linkedin ? (
             <li>
-              <a href={site.social.linkedin}>{linkedinLabel}</a>
+              <a
+                href={site.social.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {linkedinLabel}
+              </a>
             </li>
           ) : null}
         </ul>
+
+        {resume.summary ? <p className="cv-lede">{resume.summary}</p> : null}
       </header>
 
-      {resume.summary ? <p className="resume-summary">{resume.summary}</p> : null}
-
-      {resume.skills.length > 0 ? (
-        <ul className="resume-skills" aria-label="Skills">
-          {resume.skills.map((skill) => (
-            <li key={skill}>{skill}</li>
+      <div className="cv-grid">
+        <aside className="cv-side">
+          {resume.skillGroups.map((group) => (
+            <section key={group.label} className="cv-block">
+              <h2 className="cv-kicker">{group.label}</h2>
+              {group.label.toLowerCase() === "tooling" ? (
+                <ul className="cv-tools">
+                  {group.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              ) : (
+                <ul className="cv-tags">
+                  {group.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              )}
+            </section>
           ))}
-        </ul>
-      ) : null}
 
-      <section className="resume-section">
-        <h2 className="resume-section-label">Experience</h2>
-        <div className="resume-companies">
-          {resume.companies.map((company) => (
-            <div key={`${company.name}-${company.period}`} className="resume-company">
-              <div className="resume-company-head">
-                <h3 className="resume-company-name">
-                  {company.href ? (
-                    <a href={company.href} target="_blank" rel="noopener noreferrer">
-                      {company.name}
-                    </a>
-                  ) : (
-                    company.name
-                  )}
-                </h3>
-                <span className="resume-period">{company.period}</span>
-              </div>
-              <ul className="resume-roles">
-                {company.roles.map((role) => (
-                  <li key={`${role.title}-${role.period ?? company.period}`}>
-                    <div className="resume-role-head">
-                      <p className="resume-role-title">{role.title}</p>
-                      {role.period ? (
-                        <span className="resume-period resume-period-role">
-                          {role.period}
-                        </span>
-                      ) : null}
-                    </div>
-                    {role.detail ? (
-                      <p className="resume-role-detail">{role.detail}</p>
-                    ) : null}
+          {resume.education.length > 0 ? (
+            <section className="cv-block">
+              <h2 className="cv-kicker">Education</h2>
+              <ul className="cv-edu">
+                {resume.education.map((item) => (
+                  <li key={`${item.school}-${item.credential}`}>
+                    <p className="cv-edu-degree">{item.credential}</p>
+                    <p className="cv-edu-school">{item.school}</p>
+                    <p className="cv-edu-when">{item.period}</p>
                   </li>
                 ))}
               </ul>
-            </div>
-          ))}
-        </div>
-      </section>
+            </section>
+          ) : null}
+        </aside>
 
-      {resume.education.length > 0 ? (
-        <section className="resume-section">
-          <h2 className="resume-section-label">Education</h2>
-          <ul className="resume-education">
-            {resume.education.map((item) => (
-              <li key={`${item.school}-${item.credential}`}>
-                <div className="resume-edu-head">
-                  <p className="resume-edu-credential">{item.credential}</p>
-                  <span className="resume-period">{item.period}</span>
+        <main className="cv-main">
+          <h2 className="cv-kicker">Experience</h2>
+          <ul className="cv-jobs">
+            {resume.companies.map((company) => (
+              <li
+                key={`${company.name}-${company.period}`}
+                className="cv-job"
+              >
+                <div className="cv-job-top">
+                  <h3 className="cv-job-co">
+                    {company.href ? (
+                      <a
+                        href={company.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {company.name}
+                      </a>
+                    ) : (
+                      company.name
+                    )}
+                  </h3>
+                  <span className="cv-when">{company.period}</span>
                 </div>
-                <p className="resume-edu-school">{item.school}</p>
+
+                <ul className="cv-roles">
+                  {company.roles.map((role) => (
+                    <li key={`${role.title}-${role.period ?? company.period}`}>
+                      <div className="cv-role-line">
+                        <p className="cv-role-title">{role.title}</p>
+                        {role.period ? (
+                          <span className="cv-when cv-when-sub">
+                            {role.period}
+                          </span>
+                        ) : null}
+                      </div>
+                      {role.detail ? (
+                        <p className="cv-role-note">{role.detail}</p>
+                      ) : null}
+                    </li>
+                  ))}
+                </ul>
               </li>
             ))}
           </ul>
-        </section>
-      ) : null}
+        </main>
+      </div>
     </article>
   );
 }

@@ -331,9 +331,14 @@ export type ResumeCompany = {
   roles: ResumeRole[];
 };
 
+export type ResumeSkillGroup = {
+  label: string;
+  items: string[];
+};
+
 export type ResumeContent = {
   summary: string;
-  skills: string[];
+  skillGroups: ResumeSkillGroup[];
   companies: ResumeCompany[];
   education: ExperienceEducation[];
 };
@@ -344,7 +349,12 @@ export async function getResume(): Promise<ResumeContent | null> {
 
   return {
     summary: resume.summary?.trim() || "",
-    skills: resume.skills.map((s) => s.trim()).filter(Boolean),
+    skillGroups: resume.skillGroups
+      .map((group) => ({
+        label: group.label.trim(),
+        items: group.items.map((item) => item.trim()).filter(Boolean),
+      }))
+      .filter((group) => group.label && group.items.length > 0),
     companies: resume.companies.map((company) => ({
       name: company.name,
       href: company.href?.trim() || undefined,

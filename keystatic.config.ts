@@ -92,11 +92,24 @@ export default config({
           description: "Two lines max — the pitch under your name.",
           multiline: true,
         }),
-        skills: fields.array(fields.text({ label: "Skill" }), {
-          label: "Skills",
-          description: "Short chips — keep to 4–6 for one page.",
-          itemLabel: (props) => props.value || "Skill",
-        }),
+        skillGroups: fields.array(
+          fields.object({
+            label: fields.text({
+              label: "Group label",
+              description: 'e.g. "Skills" or "Tooling".',
+            }),
+            items: fields.array(fields.text({ label: "Item" }), {
+              label: "Items",
+              itemLabel: (props) => props.value || "Item",
+            }),
+          }),
+          {
+            label: "Skills & tooling",
+            description:
+              "Labeled rows under the summary — typically Skills then Tooling.",
+            itemLabel: (props) => props.fields.label.value || "Group",
+          },
+        ),
         companies: fields.array(
           fields.object({
             name: fields.text({ label: "Company" }),

@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { ResumeDocument } from "@/components/ResumeDocument";
 import { ResumeToolbar } from "@/components/ResumeToolbar";
 import { getPortfolioContent, getResume } from "@/lib/content";
+import "./resume.css";
 
 export async function generateMetadata() {
   const { site } = await getPortfolioContent();
