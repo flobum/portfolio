@@ -17,9 +17,6 @@ export function ResumeToolbar({ name }: ResumeToolbarProps) {
           ← {name}
         </Link>
         <div className="flex items-center gap-x-5 text-xs tracking-[-0.01em] text-muted">
-          <Link href="/experience" className="style-link">
-            Full experience
-          </Link>
           <button
             type="button"
             onClick={() => window.print()}

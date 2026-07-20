@@ -145,7 +145,16 @@ function ExperienceSectionBlock({
             <p className="mt-1 text-[11px] tabular-nums text-muted sm:hidden">
               {role.period}
             </p>
-            {role.summary ? (
+            {role.highlights.length > 0 ? (
+              <ul className="mt-2 max-w-2xl space-y-1.5 text-[13px] leading-relaxed text-muted">
+                {role.highlights.map((item) => (
+                  <li key={item} className="flex gap-2">
+                    <span className="mt-[0.55em] h-1 w-1 shrink-0 rounded-full bg-muted" aria-hidden="true" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            ) : role.summary ? (
               <p className="mt-1.5 max-w-2xl text-[13px] leading-relaxed text-muted">
                 {role.summary}
               </p>

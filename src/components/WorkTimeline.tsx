@@ -29,7 +29,19 @@ export function WorkTimeline({
   const router = useRouter();
   const [hoveredId, setHoveredId] = useState<string | null>(null);
 
-  let impactIndex = 0;
+  const personalItemCount = personal.length + (lap ? 1 : 0);
+  const hasPersonalSection = personalItemCount > 0;
+  const firstProjectSectionIndex = hasPersonalSection ? 2 : 1;
+
+  // Continue numbering after personal highlights + career break.
+  const projectIndexById = new Map(
+    groups
+      .flatMap((group) => group.projects)
+      .map((project, index) => [
+        project.id,
+        personalItemCount + index + 1,
+      ]),
+  );
 
   const openProject = (project: WorkProject) => {
     router.push(`/work/${project.id}`);
@@ -85,7 +97,11 @@ export function WorkTimeline({
 
         <div className="flex-1 overflow-y-auto">
           <div className="w-full pb-20 pt-10">
-            <PersonalHighlights items={personal} lap={lap} />
+            <PersonalHighlights
+              items={personal}
+              lap={lap}
+              sectionIndex={1}
+            />
 
             {groups.map((group, groupIndex) => (
               <Fragment key={group.id}>
@@ -110,14 +126,18 @@ export function WorkTimeline({
                         {group.name}
                       </h2>
                       <span className="text-[11px] tabular-nums text-faint">
-                        {String(group.projects.length).padStart(2, "0")}
+                        {String(firstProjectSectionIndex + groupIndex).padStart(
+                          2,
+                          "0",
+                        )}
                       </span>
                     </div>
 
                     <ul>
                       {group.projects.map((project) => {
-                        impactIndex += 1;
-                        const indexLabel = String(impactIndex).padStart(2, "0");
+                        const indexLabel = String(
+                          projectIndexById.get(project.id) ?? 0,
+                        ).padStart(2, "0");
                         const isHovered = hoveredId === project.id;
 
                         return (

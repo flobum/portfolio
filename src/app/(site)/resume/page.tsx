@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { ResumeDocument } from "@/components/ResumeDocument";
+import { ResumeFrame } from "@/components/ResumeFrame";
 import { ResumeToolbar } from "@/components/ResumeToolbar";
 import { getPortfolioContent, getResume } from "@/lib/content";
 import "./resume.css";
@@ -27,11 +28,9 @@ export default async function ResumePage() {
       <ResumeToolbar name={site.name} />
 
       <div className="resume-stage px-4 py-8 md:px-8 md:py-12 print:p-0">
-        <p className="resume-hint mx-auto mb-6 max-w-[210mm] text-center text-[11px] tracking-[-0.01em] text-muted print:hidden">
-          One page · curated roles · use Download PDF (or ⌘P) and choose “Save as
-          PDF”
-        </p>
-        <ResumeDocument site={site} resume={resume} />
+        <ResumeFrame>
+          <ResumeDocument site={site} resume={resume} />
+        </ResumeFrame>
       </div>
     </div>
   );

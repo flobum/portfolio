@@ -72,6 +72,10 @@ export default config({
         title: fields.text({ label: "Title / role" }),
         tagline: fields.text({ label: "Tagline", multiline: true }),
         email: fields.text({ label: "Email" }),
+        phone: fields.text({
+          label: "Phone",
+          description: "Shown on the resume header.",
+        }),
         location: fields.text({ label: "Location" }),
         resumeUrl: fields.text({
           label: "Resume URL",
@@ -126,16 +130,16 @@ export default config({
                 title: fields.text({
                   label: "Title",
                   description:
-                    'Use · to combine titles, e.g. "Lead · Senior Product Designer".',
+                    "One role per entry — do not combine titles.",
                 }),
                 period: fields.text({
                   label: "Role period",
                   description: "Optional if it matches the company period.",
                 }),
-                detail: fields.text({
-                  label: "Detail",
-                  description: "One tight line of impact.",
-                  multiline: true,
+                highlights: fields.array(fields.text({ label: "Highlight" }), {
+                  label: "Highlights",
+                  description: "Bullet points under this role.",
+                  itemLabel: (props) => props.value || "Highlight",
                 }),
               }),
               {
@@ -250,8 +254,14 @@ export default config({
             }),
             summary: fields.text({
               label: "Summary",
-              description: "Optional one or two sentences.",
+              description:
+                "Optional — one or two sentences. Prefer Highlights for roles; use Summary for career breaks.",
               multiline: true,
+            }),
+            highlights: fields.array(fields.text({ label: "Highlight" }), {
+              label: "Highlights",
+              description: "Bullet points under this role (same format as Resume).",
+              itemLabel: (props) => props.value || "Highlight",
             }),
             href: fields.text({
               label: "Link",

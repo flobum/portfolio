@@ -8,11 +8,13 @@ import { PersonalHighlightRow } from "./PersonalHighlightRow";
 type PersonalHighlightsProps = {
   items: PersonalHighlight[];
   lap: LapSummary | null;
+  sectionIndex?: number;
 };
 
 export function PersonalHighlights({
   items = [],
   lap,
+  sectionIndex = 1,
 }: PersonalHighlightsProps) {
   const count = items.length + (lap ? 1 : 0);
   if (count === 0) return null;
@@ -34,7 +36,7 @@ export function PersonalHighlights({
           Personal highlights
         </h2>
         <span className="text-[11px] tabular-nums text-faint">
-          {String(count).padStart(2, "0")}
+          {String(sectionIndex).padStart(2, "0")}
         </span>
       </div>
 

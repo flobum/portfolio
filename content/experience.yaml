@@ -4,23 +4,25 @@ roles:
     employer: Tactiq
     role: Staff Product Designer
     period: Jun 2026 – Present
-    summary: >-
-      Leading product design for an AI note taker across Google Meet, Zoom, and
-      Teams.
+    highlights:
+      - Leading product design for an AI note taker across Google Meet, Zoom, and Teams
     href: https://tactiq.io
   - kind: role
     employer: Zitcha
     role: Product Owner
     period: Apr 2026 – Jun 2026
-    summary: >-
-      Stepped into product ownership — configuration for retail media,
-      audiences, and margins.
+    highlights:
+      - Ran an AI-first user experience team — bridging product ownership and design delivery
     href: https://zitcha.com
   - kind: role
     employer: Zitcha
     role: Product Design Lead
     period: Nov 2025 – Apr 2026
-    summary: Autonomous retail media vision, IA, and modernising the component library.
+    highlights:
+      - Defined autonomous retail media vision and pitched Zitcha’s first AI team
+      - Designed configuration for retail media setup — audiences, margins, and campaign orchestration
+      - Strengthened retail media IA and modernised the component library
+      - Prototyped with Claude, Codex, and Lovable for client validation
     href: https://zitcha.com
   - kind: break
     employer: Full-time break
@@ -31,55 +33,62 @@ roles:
     employer: Dovetail
     role: Contract — Design System
     period: Nov 2024 – Oct 2025
-    summary: Design system work alongside advisory, including dark mode strategy.
+    highlights:
+      - Design system work alongside advisory, including dark mode strategy
     href: https://dovetail.com
   - kind: role
     employer: Dovetail
     role: Product Advisor
     period: Jul 2024 – Oct 2025
-    summary: Mentored new designers and shaped a dark mode design system strategy.
+    highlights:
+      - Mentored new designers and drafted a dark mode design system strategy
     href: https://dovetail.com
   - kind: role
     employer: Dovetail
-    role: Head of Design
+    role: Head of Design (interim)
     period: Nov 2023 – Jul 2024
-    summary: >-
-      Relaunched Dovetail as a customer insights platform. Hired and led the
-      design team.
+    highlights:
+      - Relaunched Dovetail as a customer insights platform — discoverability, PII, analysis, and navigation
+      - Hired seniors and coached designers into leaders; left a team that could run without me
+      - Shipped Magic analysis, semantic search, and feedback channels
     href: https://dovetail.com
   - kind: role
     employer: Dovetail
     role: Lead Product Designer
     period: Aug 2023 – May 2024
-    summary: Grew self-service, enterprise, and integrations — IC and manager.
+    highlights:
+      - Grew self-service, enterprise, integrations, and web traffic as IC and people manager
+      - Scaled Dovetail for enterprise organisations — unblocked deals and lifted enterprise NPS from 14 to 23
+      - Made research safe to share at enterprise scale, recovering a stalled trust bet in six weeks
     href: https://dovetail.com
   - kind: role
     employer: Dovetail
     role: Senior Product Designer
     period: Jul 2021 – Sep 2023
-    summary: >-
-      Led design for a new customer insights product and launched the
-      integrations team.
+    highlights:
+      - Led design for a new customer insights product and launched the integrations team
+      - Drove enterprise satisfaction and deal closure through design and roadmap ownership
     href: https://dovetail.com
   - kind: role
     employer: Atlassian
     role: Senior Product Designer
     period: Oct 2020 – Jun 2021
-    summary: >-
-      Opsgenie and Incident Management into Jira Service Desk — repositioning as
-      ITSM.
+    highlights:
+      - Brought Opsgenie and Incident Management into Jira Service Desk as a full ITSM platform
     href: https://www.atlassian.com
   - kind: role
     employer: Atlassian
     role: Designer
     period: Apr 2017 – Sep 2020
-    summary: Cross-product UX between Jira Service Desk and Jira Software.
+    highlights:
+      - Fixed cross-product UX between Jira Service Desk and Jira Software to drive adoption across both
     href: https://www.atlassian.com
   - kind: role
     employer: Atlassian
     role: Graduate Designer
     period: Jan 2016 – Mar 2017
-    summary: Activation and help center for Jira Service Desk.
+    highlights:
+      - Improved activation and the help center experience for Jira Service Desk
     href: https://www.atlassian.com
   - kind: role
     employer: UTS
@@ -92,7 +101,7 @@ roles:
   - kind: role
     employer: Vivant
     role: UX Research & Design Intern
-    period: Jan 2014 – Jul 2014
+    period: Jan 2014 – Dec 2014
   - kind: role
     employer: American Express
     role: Business Analyst
@@ -108,6 +117,3 @@ education:
   - school: University of Technology Sydney
     credential: Bachelor of Information Technology
     period: 2012 – 2014
-  - school: Central Coast Grammar School
-    credential: Secondary education
-    period: 2006 – 2011

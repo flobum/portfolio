@@ -71,4 +71,4 @@ Upload through Keystatic. Files land in:
 - `public/images/lap/`
 ## Resume
 
-Edit **Resume (1-page PDF)** in Keystatic — curated companies, skills, and education for a single A4 page. Preview and download at `/resume` (Print → Save as PDF). Keep copy tight; the full timeline stays on `/experience`.
+Edit **Resume (1-page PDF)** in Keystatic — curated companies, skills, and education for a single A4 page. Preview and download at `/resume` (Print → Save as PDF). List each role separately with bullet highlights; the full timeline stays on `/experience`.

@@ -27,6 +27,7 @@ export type SiteConfig = {
   title: string;
   tagline: string;
   email: string;
+  phone: string;
   location: string;
   resumeUrl: string;
   social: {
@@ -159,6 +160,7 @@ export async function getPortfolioContent(): Promise<PortfolioContent> {
       title: site.title,
       tagline: site.tagline,
       email: site.email,
+      phone: site.phone?.trim() || "",
       location: site.location,
       resumeUrl: site.resumeUrl,
       social: {
@@ -267,6 +269,7 @@ export type ExperienceRole = {
   role: string;
   period: string;
   summary?: string;
+  highlights: string[];
   href?: string;
 };
 
@@ -321,7 +324,7 @@ function companyPeriod(roles: ExperienceRole[]): string {
 export type ResumeRole = {
   title: string;
   period?: string;
-  detail?: string;
+  highlights: string[];
 };
 
 export type ResumeCompany = {
@@ -362,7 +365,9 @@ export async function getResume(): Promise<ResumeContent | null> {
       roles: company.roles.map((role) => ({
         title: role.title,
         period: role.period?.trim() || undefined,
-        detail: role.detail?.trim() || undefined,
+        highlights: (role.highlights ?? [])
+          .map((item) => item.trim())
+          .filter(Boolean),
       })),
     })),
     education: resume.education.map((item) => ({
@@ -424,6 +429,9 @@ export async function getExperience(): Promise<ExperienceContent | null> {
       role: entry.role,
       period: entry.period,
       summary,
+      highlights: (entry.highlights ?? [])
+        .map((item) => item.trim())
+        .filter(Boolean),
       href,
     });
   }
